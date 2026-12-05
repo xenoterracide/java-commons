@@ -1,6 +1,6 @@
 {
   "name": "java-commons",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "private": true,
   "license": "Apache-2.0",
   "devDependencies": {
