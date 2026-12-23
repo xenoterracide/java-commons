@@ -34,7 +34,11 @@ Read these files instead of trusting a copy of their contents here. Versions and
 | Static-analysis config                         | `.config/checkstyle/`, `.config/spotbugs/` |
 | CI workflows                                   | `.github/workflows/`                       |
 | Renovate config                                | `.github/renovate.json5`                   |
+| Agent project config                           | `.config/agent/project.yaml`               |
 | Design decisions                               | `docs/superpowers/specs/`                  |
+
+Read `docs/superpowers/specs/2026-11-05-update-contract-design.md` before
+resolving `.rej` conflicts.
 
 ## Build and Test Commands
 
