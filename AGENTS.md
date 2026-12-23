@@ -15,7 +15,6 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
 ## Source of Truth
 
-<<<<<<< before updating
 Read these files instead of trusting a copy of their contents here. Versions and rules drift; these do not.
 
 | For                                            | See                                        |
@@ -35,7 +34,11 @@ Read these files instead of trusting a copy of their contents here. Versions and
 | Static-analysis config                         | `.config/checkstyle/`, `.config/spotbugs/` |
 | CI workflows                                   | `.github/workflows/`                       |
 | Renovate config                                | `.github/renovate.json5`                   |
+| Agent project config                           | `.config/agent/project.yaml`               |
 | Design decisions                               | `docs/superpowers/specs/`                  |
+
+Read `docs/superpowers/specs/2026-11-05-update-contract-design.md` before
+resolving `.rej` conflicts.
 
 ## Build and Test Commands
 
@@ -139,16 +142,6 @@ Hooks live in `.config/git/hooks`.
   lockfile changed
 
 Hooks exit immediately in CI (`[ -n "$CI" ]`).
-=======
-- Template: `copier.yaml` in [xenoterracide/base-template](https://github.com/xenoterracide/base-template)
-- Answers: `.copier-answers.yml` in this repo
-- Agent project config: `.config/agent/project.yaml` — tracker facts for agent workflows.
-- Design decisions: `docs/superpowers/specs/` — read
-  `2026-11-05-update-contract-design.md` before resolving `.rej` conflicts.
-- Updates: `uvx copier update --trust` refreshes from template
-- Hooks heal the toolchain: `.envrc`, `contribute`, and the post hooks call
-  `.config/git/hooks/heal.sh`. A failed heal never breaks a checkout.
->>>>>>> after updating
 
 ### Renovate
 
